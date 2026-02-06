@@ -1,0 +1,76 @@
+/* Page background */
+body{
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-image: url("background.png");
+  background-repeat: repeat;
+  background-size: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main card */
+.container{
+  width: 800px;
+  max-width: 90%;
+  min-height: 350px;
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 20px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Text section */
+.letter{
+  width: 60%;
+}
+
+h1{
+  font-family: 'Sacramento', cursive;
+  color: #6b4c7a;
+  font-size: 48px;
+  margin: 0;
+}
+
+p{
+  margin-top: 15px;
+  font-size: 18px;
+  color: #555;
+}
+
+/* Flower image */
+.flower-box{
+  width: 35%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flower-box img{
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 10px rgba(0,0,0,0.15));
+}
+
+/* Mobile responsiveness */
+@media (max-width: 700px){
+  .container{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .letter,
+  .flower-box{
+    width: 100%;
+  }
+
+  .flower-box{
+    margin-top: 20px;
+  }
+}
